@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>University Notes — StudyVault</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/script.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container"><h1 class="brand"><a href="index.html">StudyVault</a></h1>
+  <nav class="nav"><a href="index.html">Home</a><a href="ssc.html">SSC</a><a href="hssc.html">HSSC</a><a href="entry.html">Entry Tests</a><a href="university.html">University</a><a href="submit.html" class="pill">Submit Notes</a></nav></div></header>
+
+  <main class="container">
+    <h2>University — Department & Semester Notes</h2>
+    <div class="controls">
+      <select id="uniDept">
+        <option value="all">All Departments</option>
+        <option>Computer Science</option>
+        <option>Business</option>
+        <option>Engineering</option>
+        <option>Arts</option>
+      </select>
+      <select id="uniSemester"><option value="all">All Semesters</option><option>1</option><option>2</option><option>3</option></select>
+      <button id="uniFilter" class="btn">Filter</button>
+    </div>
+
+    <div id="uniList" class="list"></div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><small>© 2025 StudyVault</small></div></footer>
+</body>
+</html>

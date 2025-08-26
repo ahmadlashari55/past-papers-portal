@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Submit Notes — StudyVault</title>
+<link rel="stylesheet" href="assets/style.css"><script defer src="assets/script.js"></script></head>
+<body>
+  <header class="site-header"><div class="container"><h1 class="brand"><a href="index.html">StudyVault</a></h1>
+  <nav class="nav"><a href="index.html">Home</a><a href="ssc.html">SSC</a><a href="hssc.html">HSSC</a><a href="entry.html">Entry Tests</a><a href="university.html">University</a><a href="submit.html" class="pill">Submit Notes</a></nav></div></header>
+
+  <main class="container">
+    <h2>Submit Your Notes / Past Paper</h2>
+    <form id="submitForm" class="stack">
+      <label>Title<input id="sub_title" required /></label>
+      <label>Class/Category
+        <select id="sub_category">
+          <option value="ssc">SSC</option><option value="hssc">HSSC</option><option value="entry">Entry</option><option value="university">University</option>
+        </select>
+      </label>
+      <label>Subject<input id="sub_subject" required /></label>
+      <label>Year<input id="sub_year" type="number" min="1900" max="2100" /></label>
+      <label>Upload file (PDF/DOCX)
+        <input id="sub_file" type="file" accept=".pdf,.doc,.docx" />
+      </label>
+      <label>Comments / Notes<textarea id="sub_notes"></textarea></label>
+      <label><input id="sub_terms" type="checkbox" required /> I confirm I have rights to upload this file.</label>
+      <button class="btn btn-primary" type="submit">Submit (demo)</button>
+    </form>
+
+    <div id="subList" class="list mt-4"></div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><small>© 2025 StudyVault</small></div></footer>
+</body>
+</html>

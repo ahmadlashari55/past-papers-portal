@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Entry Tests — StudyVault</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/script.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container"><h1 class="brand"><a href="index.html">StudyVault</a></h1>
+  <nav class="nav"><a href="index.html">Home</a><a href="ssc.html">SSC</a><a href="hssc.html">HSSC</a><a href="entry.html">Entry Tests</a><a href="university.html">University</a><a href="submit.html" class="pill">Submit Notes</a></nav></div></header>
+
+  <main class="container">
+    <h2>Entry Tests — MDCAT, ECAT, NTS</h2>
+    <div class="controls">
+      <select id="entryTest">
+        <option value="mdcat">MDCAT</option>
+        <option value="ecat">ECAT</option>
+        <option value="nts">NTS</option>
+      </select>
+      <select id="entryYear"><option value="all">Any Year</option><option>2024</option><option>2023</option></select>
+      <button id="entryFilter" class="btn">Filter</button>
+    </div>
+
+    <div id="entryList" class="list"></div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><small>© 2025 StudyVault</small></div></footer>
+</body>
+</html>
